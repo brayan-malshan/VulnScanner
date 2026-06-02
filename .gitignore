@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.env
+venv/
+.env
+
+# Node
+node_modules/
+.expo/
+dist/
+build/
+
+# APK files
+*.apk
+uploads/
+reports/
+
+# Database
+*.db
+*.sqlite
+
+# Docker
+*.log
